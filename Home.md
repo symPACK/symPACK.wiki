@@ -17,8 +17,8 @@ git clone git@github.com:symPACK/symPACK.git  /path/to/sympack
 
 ### UPC++
 
-**SymPACK** requires the **UPC++ v1.0** library to be installed. The minimum supported release version is 2019.9.0. 
-It can be downloaded at [upcxx.lbl.gov](upcxx.lbl.gov).
+**SymPACK** requires the [**UPC++ v1.0**](https://upcxx.lbl.gov) library to be installed. The minimum supported release version is 2019.9.0. 
+It can be downloaded at [upcxx.lbl.gov](https://upcxx.lbl.gov).
 UPC++ contains a CMake config file which **symPACK** is using to link to the library. The install path
 needs to be provided to CMake as follows:
 ```
